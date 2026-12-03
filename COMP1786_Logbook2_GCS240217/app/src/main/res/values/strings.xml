@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">COMP1786_Logbook2_GCS240217</string>
+    <string name="btnText">+</string>
+    <string name="btnSave">Save Event</string>
+    <string name="addEventTitle">Add New Event</string>
+    <string name="eventNameHint">Event Name</string>
+    <string name="descriptionHint">Description</string>
+    <string name="locationHint">Location</string>
+    <string name="dateHint">Date</string>
+    <string name="organiserHint">Organiser</string>
+    <string name="typeHint">Event Type</string>
+</resources>
