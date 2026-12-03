@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">COMP1786_logbook3_GCS240217</string>
+    <string name="btnText">+</string>
+    <string name="btnSave">Save Event</string>
+    <string name="btnUpdate">Update Event</string>
+    <string name="addEventTitle">Add New Event</string>
+    <string name="editEventTitle">Edit Event</string>
+    <string name="eventNameHint">Event Name</string>
+    <string name="descriptionHint">Description</string>
+    <string name="locationHint">Location</string>
+    <string name="dateHint">Date</string>
+    <string name="organiserHint">Organiser</string>
+    <string name="typeHint">Event Type</string>
+    <string name="statusHint">Event Status</string>
+    <string name="editEvent">Edit Event</string>
+    <string name="deleteEvent">Delete Event</string>
+    <string name="confirmDelete">Are you sure you want to delete this event?</string>
+    <string name="emptyEvents">No events added yet.\nTap \'+\' to create one!</string>
+</resources>
