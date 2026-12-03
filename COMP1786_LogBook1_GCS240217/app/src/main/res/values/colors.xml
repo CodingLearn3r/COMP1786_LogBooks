@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bgColor">#38009BD4</color>
+    <color name="etColor">#455A64</color>
+    <color name="btnColor">#3F51B5</color>
+    <color name="BMIObese">#D72C2C</color>
+    <color name="BMIOverweight">#EFEB5533</color>
+    <color name="BMIHealthy">#20C120</color>
+    <color name="BMIUnderweight">#D1C322</color>
+</resources>

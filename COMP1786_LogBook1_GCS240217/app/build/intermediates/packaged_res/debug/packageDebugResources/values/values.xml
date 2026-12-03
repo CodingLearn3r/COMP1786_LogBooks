@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="spUOM">
+        <item>Metric (kg/m^2)</item>
+        <item>Imperial (lb/in^2)</item>
+    </string-array>
+    <color name="BMIHealthy">#20C120</color>
+    <color name="BMIObese">#D72C2C</color>
+    <color name="BMIOverweight">#EFEB5533</color>
+    <color name="BMIUnderweight">#D1C322</color>
+    <color name="bgColor">#38009BD4</color>
+    <color name="black">#FF000000</color>
+    <color name="btnColor">#3F51B5</color>
+    <color name="etColor">#455A64</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">COMP1786_LogBook1_GCS240217</string>
+    <string name="btnBMI">Calculate BMI</string>
+    <string name="etHeightHintImperial">Height ex: 60</string>
+    <string name="etHeightHintMetric">Height ex: 1.6</string>
+    <string name="etWeightHintImperial">Weight ex: 150</string>
+    <string name="etWeightHintMetric">Weight ex: 65</string>
+    <string name="tvBMI">BMI: _____</string>
+    <string name="tvHeight">Height:</string>
+    <string name="tvHeightUOM">m</string>
+    <string name="tvInstruction">Please enter your Height and Weight</string>
+    <string name="tvInstructionIcon1">⚫</string>
+    <string name="tvTitle">BMI Calculator</string>
+    <string name="tvUOM">Unit Of Measurement:</string>
+    <string name="tvWeight">Weight:</string>
+    <string name="tvWeightUOM">kg</string>
+    <style name="Base.Theme.COMP1786_LogBook1_GCS240217" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.COMP1786_LogBook1_GCS240217" parent="Base.Theme.COMP1786_LogBook1_GCS240217"/>
+</resources>
